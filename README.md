@@ -13,7 +13,6 @@
 - IndiaSkills 2025-26 Participant
 
 📫 Email: payalpawar1604@gmail.com
+
 🔗 LinkedIn:
 https://www.linkedin.com/in/payal-pawar-90bb61291/
-🔗 GitHub:
-https://github.com/payalpawar16
