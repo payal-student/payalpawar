@@ -25,7 +25,7 @@
 📫 Email: payalpawar1604@gmail.com
 
 🔗 LinkedIn:
-www.linkedin.com/in/payal-pawar
+https://www.linkedin.com/in/payal-pawar-90bb61291/
 
 🔗 GitHub:
 https://github.com/payalpawar16
